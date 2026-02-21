@@ -9,7 +9,6 @@ saved to flat .csv files (for subsequent loading into a MySQL database).
 
 ### Further details
 
-This analysis was performed alongside an industry partner, as part of the Insight Data Science Fellows program in NYC.
+This analysis was performed alongside an industry partner, as part of the Insight Data Science Fellows program.
 
-For more information about the black market archives, see:                                                                  
-https://www.gwern.net/Black-market%20archives
+For more info. about the black market archives, see:                        https://www.gwern.net/Black-market%20archives
